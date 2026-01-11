@@ -1,0 +1,6 @@
+	
+futu_api==9.4.5408
+longport==3.0.18
+pandas==2.2.0
+streamlit==1.52.2
+PyYAML==6.0.3
